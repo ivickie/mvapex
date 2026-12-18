@@ -46,7 +46,6 @@ const SERVICE_ICONS = {
   'ai-application-development': ICONS.cpu,
   'desktop-application-development': ICONS.monitor,
   'church-management-software': ICONS.building,
-  'it-consulting': ICONS.compass,
   'digital-marketing-and-seo': ICONS.trend,
   'product-strategy-and-management': ICONS.map
 };
@@ -173,7 +172,7 @@ function renderFooter() {
           <a href="/" class="brand-logo" aria-label="MV-Apex Digital Solutions">
             <img src="${SITE.logo}" alt="MV-Apex Digital Solutions Logo" width="150" height="40" loading="lazy">
           </a>
-          <p>${SITE.legalName} (${SITE.rcNumber}) is a Nigerian software engineering and digital transformation company serving businesses and institutions locally and globally from Abuja, Nigeria.</p>
+          <p>${SITE.legalName} (${SITE.rcNumber}) — Abuja-based software engineering studio serving businesses worldwide.</p>
           <div class="footer-socials">
             <a href="${SITE.socials.github}" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="MV-Apex on GitHub">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.79-.26.79-.58v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.31.76-1.6-2.67-.31-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.19.69.8.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12Z"/></svg>
@@ -203,7 +202,6 @@ function renderFooter() {
           <h3>Strategy &amp; Growth</h3>
           <div class="footer-links">
             <a href="/services/website-design-and-development">Web Design &amp; Development</a>
-            <a href="/services/it-consulting">IT Consulting</a>
             <a href="/services/digital-marketing-and-seo">Digital Marketing &amp; SEO</a>
             <a href="/services/product-strategy-and-management">Product Strategy</a>
             <a href="/cost-calculator">Cost Calculator</a>
@@ -336,7 +334,7 @@ function renderProjectVisual(project, loading = 'lazy') {
       <div class="preview-modules">${modulesHtml}</div>
       <div class="preview-caption">
         <span>${project.productType}</span>
-        <span>Visual schematic · Live UI screens available on request</span>
+        <span>Architecture Schematic</span>
       </div>
     </div>`;
 }
@@ -351,7 +349,7 @@ function renderPortfolioCard(project) {
         ${renderProjectVisual(project)}
       </div>
       <div class="portfolio-body">
-        <div class="portfolio-meta">${project.industry} · ${project.productType}</div>
+        <div class="portfolio-meta">${project.productType}</div>
         <h3><a href="/portfolio/${project.slug}">${project.name}</a></h3>
         <p>${project.summary}</p>
         <div class="portfolio-footer">
@@ -391,9 +389,6 @@ function renderEstimatorSection() {
             </label>
             <label class="est-option est-service-option">
               <input type="radio" name="est-service" value="web"> Website &amp; Booking
-            </label>
-            <label class="est-option est-service-option">
-              <input type="radio" name="est-service" value="consulting"> IT Consulting
             </label>
             <label class="est-option est-service-option">
               <input type="radio" name="est-service" value="marketing"> Digital Marketing &amp; SEO
@@ -463,7 +458,7 @@ function renderEstimatorSection() {
         </div>
 
         <p class="estimate-disclaimer">
-          <strong>Important:</strong> Figures shown are preliminary planning projections—not binding quotations. Final pricing and delivery milestones are confirmed after technical discovery and scoping.
+          <strong>Note:</strong> Preliminary planning estimate only—final pricing is confirmed after discovery.
         </p>
 
         <div class="summary-actions">
@@ -480,9 +475,9 @@ function renderContactSection(heading = 'Start a Project With MV-Apex') {
   <section class="section" id="contact">
     <div class="container">
       <div class="section-header center">
-        <span class="eyebrow">Start a Conversation</span>
+        <span class="eyebrow">Start a Project</span>
         <h2>${heading}</h2>
-        <p>Tell us about the software system, SaaS product, website, or digital transformation goal you are planning. Our senior engineering team responds within one business day.</p>
+        <p>Tell us what you are building. Our engineering team responds within one business day.</p>
       </div>
 
       <div class="contact-grid">
@@ -515,9 +510,9 @@ function renderContactSection(heading = 'Start a Project With MV-Apex') {
               <svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
             </div>
             <div>
-              <h3>Headquarters &amp; Coverage</h3>
+              <h3>Headquarters</h3>
               <p>${SITE.address.full}</p>
-              <p style="font-size:0.84rem;color:var(--text-muted);margin-top:4px;">Serving organizations across Nigeria, Africa, and international markets remotely.</p>
+              <p style="font-size:0.84rem;color:var(--text-muted);margin-top:4px;">Serving Nigeria and international clients.</p>
             </div>
           </div>
         </div>
@@ -550,7 +545,6 @@ function renderContactSection(heading = 'Start a Project With MV-Apex') {
                   <option value="ai">AI Application Development</option>
                   <option value="desktop">Desktop Application Development</option>
                   <option value="web">Website Design &amp; Development</option>
-                  <option value="consulting">IT Consulting &amp; Architecture</option>
                   <option value="marketing">Digital Marketing &amp; SEO</option>
                   <option value="product">Product Strategy &amp; Management</option>
                 </select>
@@ -558,8 +552,8 @@ function renderContactSection(heading = 'Start a Project With MV-Apex') {
             </div>
 
             <div class="form-group">
-              <label for="contact-message" class="form-label">Project Brief &amp; Goals *</label>
-              <textarea id="contact-message" class="form-control" rows="5" placeholder="Describe the problem you want to solve, key users, desired timeline, or any integrations needed..." required></textarea>
+              <label for="contact-message" class="form-label">Project Brief *</label>
+              <textarea id="contact-message" class="form-control" rows="4" placeholder="Briefly describe your goals, timeline, or key features..." required></textarea>
             </div>
 
             <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Submit Project Enquiry</button>
@@ -575,20 +569,20 @@ function renderContactSection(heading = 'Start a Project With MV-Apex') {
    ========================================================================== */
 const HOME_FAQS = [
   {
-    q: 'What types of software does MV-Apex Digital Solutions build?',
-    a: 'MV-Apex engineers custom business software, multi-tenant SaaS platforms, enterprise and church management systems (such as FPM Global), AI-powered desktop applications (such as GloryBeam), and commercial booking/e-commerce web platforms (such as Susse Wellness Spa).'
+    q: 'What types of software does MV-Apex build?',
+    a: 'We build custom business software, multi-tenant SaaS platforms, enterprise and church management systems (FPM Global), AI desktop software (GloryBeam), and booking/e-commerce web platforms (Susse Wellness Spa).'
   },
   {
-    q: 'Where is MV-Apex located and do you work with international clients?',
-    a: 'MV-Apex Digital Solutions LTD (RC 9587441) is headquartered in Abuja, FCT, Nigeria, and partners with businesses, startups, and institutions across Nigeria, Africa, Europe, and North America through structured remote delivery.'
+    q: 'Where is MV-Apex located and do you work internationally?',
+    a: 'MVApex Digital Solutions LTD (RC 9587441) is based in Abuja, Nigeria, and serves clients across Nigeria and worldwide.'
   },
   {
-    q: 'Is GloryBeam a website or a desktop software product?',
-    a: 'GloryBeam is a native desktop software application engineered by MV-Apex for AI-assisted church presentations and live media operations—designed to run reliably offline in media booths rather than as a browser-dependent web app.'
+    q: 'Is GloryBeam a website or desktop software?',
+    a: 'GloryBeam is native desktop software engineered for AI-assisted church presentations and offline-reliable live media operations.'
   },
   {
-    q: 'How can I estimate the budget and timeline for my software project?',
-    a: 'Use our interactive Project Cost & Timeline Estimator on this website to generate a preliminary USD or NGN range, then request a discovery session for a formal scoped engineering proposal.'
+    q: 'How can I estimate my project budget?',
+    a: 'Use our Cost Estimator below for a quick USD or NGN range, then contact us for a formal scoped quote.'
   }
 ];
 
@@ -598,18 +592,18 @@ function buildHomePage() {
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <span class="eyebrow">Software Engineering &amp; Digital Transformation · Nigeria &amp; Global</span>
+        <span class="eyebrow">Software Engineering · Nigeria &amp; Global</span>
         <h1 class="hero-title">Transforming Complex Ideas Into <span>Powerful Digital Software</span></h1>
         <p class="hero-subtitle">
-          MV-Apex Digital Solutions is a Nigerian software engineering partner building custom enterprise systems, multi-tenant SaaS platforms, AI-powered desktop applications, and high-converting commercial web platforms.
+          We engineer custom enterprise systems, multi-tenant SaaS platforms, AI desktop software, and high-converting commercial websites.
         </p>
         <div class="hero-actions">
           <a href="/contact" class="btn btn-primary btn-lg">Start a Project ${ICONS.arrow}</a>
           <a href="/portfolio" class="btn btn-secondary btn-lg">Explore Our Work</a>
         </div>
         <div class="hero-meta">
-          <span class="hero-meta-item">${ICONS.check} Registered Entity (${SITE.rcNumber})</span>
-          <span class="hero-meta-item">${ICONS.check} Web, SaaS, Enterprise, AI &amp; Desktop</span>
+          <span class="hero-meta-item">${ICONS.check} ${SITE.rcNumber}</span>
+          <span class="hero-meta-item">${ICONS.check} Web · SaaS · Enterprise · AI · Desktop</span>
           <span class="hero-meta-item">${ICONS.check} Abuja HQ · Global Delivery</span>
         </div>
       </div>
@@ -618,27 +612,27 @@ function buildHomePage() {
         <div class="system-window" aria-label="Overview of MV-Apex software engineering systems">
           <div class="window-bar">
             <div class="window-dots"><span></span><span></span><span></span></div>
-            <div class="window-url">mvapex.engineering / systems-overview</div>
+            <div class="window-url">mvapex.engineering / systems</div>
           </div>
           <div class="window-body">
             <a href="/portfolio/fpm-global" class="arch-card">
               <div class="arch-card-info">
-                <h3>FPM Global — Enterprise Management</h3>
-                <p>Multi-department institutional administration, RBAC governance, and operational workflows.</p>
+                <h3>FPM Global</h3>
+                <p>Enterprise church management &amp; branch workflows.</p>
               </div>
               <span class="badge badge-primary">Enterprise</span>
             </a>
             <a href="/portfolio/glorybeam" class="arch-card">
               <div class="arch-card-info">
-                <h3>GloryBeam — AI Desktop Software</h3>
-                <p>AI-assisted church presentation desktop application engineered for live media booths.</p>
+                <h3>GloryBeam</h3>
+                <p>AI-powered church presentation desktop software.</p>
               </div>
               <span class="badge badge-accent">AI · Desktop</span>
             </a>
             <a href="/portfolio/susse-wellness-spa" class="arch-card">
               <div class="arch-card-info">
-                <h3>Susse Wellness Spa — Booking &amp; Payments</h3>
-                <p>Live 4-step reservation platform with Moniepoint/Monnify checkout and OTP guest portal.</p>
+                <h3>Susse Wellness Spa</h3>
+                <p>Live 4-step booking platform with Monnify checkout.</p>
               </div>
               <span class="badge badge-success">Live Web</span>
             </a>
@@ -664,7 +658,7 @@ function buildHomePage() {
 
   <section class="trust-strip" aria-label="Platforms and engineering standards">
     <div class="container">
-      <p class="trust-label">Organizations &amp; Platforms Supported by MV-Apex</p>
+      <p class="trust-label">Trusted by Growing Brands &amp; Institutions</p>
       <div class="partners-row">
         <div class="partner-item"><img src="/assets/SusseSpaLogo.png" alt="Susse Wellness Spa" loading="lazy" width="140" height="38"></div>
         <div class="partner-item"><img src="/assets/schoolmanagr-logo.png" alt="SchoolManagr" loading="lazy" width="140" height="38"></div>
@@ -674,20 +668,20 @@ function buildHomePage() {
 
       <div class="pillars-grid">
         <div class="pillar-card">
-          <strong>Engineering Beyond Templates</strong>
-          <span>Custom architectures across web, cloud SaaS, enterprise portals, and native desktop software.</span>
+          <strong>Custom Engineering</strong>
+          <span>Web, SaaS, enterprise &amp; desktop software.</span>
         </div>
         <div class="pillar-card">
-          <strong>Local &amp; Global Readiness</strong>
-          <span>Native Nigerian payment integrations (Monnify, Paystack) alongside international cloud standards.</span>
+          <strong>Local &amp; Global Payments</strong>
+          <span>Monnify, Paystack &amp; Stripe ready.</span>
         </div>
         <div class="pillar-card">
-          <strong>Full Code Ownership</strong>
-          <span>Clean, documented codebases with transparent IP handoff and zero restrictive vendor lock-in.</span>
+          <strong>Full IP Ownership</strong>
+          <span>Clean code with zero vendor lock-in.</span>
         </div>
         <div class="pillar-card">
-          <strong>Direct Senior Engineering</strong>
-          <span>Work directly with product architects and engineers from discovery through production launch.</span>
+          <strong>Direct Engineering</strong>
+          <span>Work directly with senior builders.</span>
         </div>
       </div>
     </div>
@@ -696,9 +690,9 @@ function buildHomePage() {
   <section class="section" id="services">
     <div class="container">
       <div class="section-header center">
-        <span class="eyebrow">Core Engineering &amp; Advisory</span>
-        <h2>End-to-End Software &amp; Digital Capabilities</h2>
-        <p>We partner with founders, enterprises, and institutions to architect, build, and scale dependable technology products.</p>
+        <span class="eyebrow">Capabilities</span>
+        <h2>Software &amp; Digital Solutions</h2>
+        <p>End-to-end engineering built for reliability, speed, and commercial growth.</p>
       </div>
 
       <div class="grid grid-3">
@@ -709,14 +703,14 @@ function buildHomePage() {
           <div class="service-icon">${SERVICE_ICONS[s.slug] || ICONS.code}</div>
           <h3><a href="/services/${s.slug}">${s.name}</a></h3>
           <p>${s.summary}</p>
-          <a href="/services/${s.slug}" class="card-link">Explore ${s.shortName} ${ICONS.arrow}</a>
+          <a href="/services/${s.slug}" class="card-link">Learn More ${ICONS.arrow}</a>
         </article>`
           )
           .join('')}
       </div>
 
       <div style="text-align:center;margin-top:40px;">
-        <a href="/services" class="btn btn-secondary btn-lg">View All 10 Specialized Services ${ICONS.arrow}</a>
+        <a href="/services" class="btn btn-secondary btn-lg">View All Services ${ICONS.arrow}</a>
       </div>
     </div>
   </section>
@@ -724,9 +718,9 @@ function buildHomePage() {
   <section class="section section-alt" id="portfolio">
     <div class="container">
       <div class="section-header center">
-        <span class="eyebrow">Selected Portfolio &amp; Case Studies</span>
-        <h2>Real Software Delivered Across Industries</h2>
-        <p>From commercial booking platforms with live payment gateways to AI-powered desktop software and enterprise church management systems.</p>
+        <span class="eyebrow">Portfolio</span>
+        <h2>Selected Work &amp; Case Studies</h2>
+        <p>Commercial web platforms, AI desktop software, enterprise church systems, and SaaS products.</p>
       </div>
 
       <div class="filter-bar" role="group" aria-label="Filter portfolio by category">
@@ -747,30 +741,30 @@ function buildHomePage() {
   <section class="section">
     <div class="container">
       <div class="section-header center">
-        <span class="eyebrow">How We Deliver</span>
-        <h2>Structured Engineering From Discovery to Production</h2>
-        <p>Every engagement follows a transparent, milestone-driven lifecycle that minimizes technical risk and keeps stakeholders informed.</p>
+        <span class="eyebrow">Process</span>
+        <h2>How We Deliver</h2>
+        <p>Four clear stages from scoping to production launch.</p>
       </div>
       <div class="process-grid">
         <div class="process-step reveal">
-          <span class="step-num">01 / DISCOVERY</span>
-          <h3>Architecture &amp; Scope</h3>
-          <p>We map business rules, user roles, integrations, and technical risks before writing a single line of production code.</p>
+          <span class="step-num">01 / SCOPE</span>
+          <h3>Discovery &amp; Architecture</h3>
+          <p>Define workflows, user roles, integrations, and milestones upfront.</p>
         </div>
         <div class="process-step reveal">
           <span class="step-num">02 / DESIGN</span>
-          <h3>UX &amp; System Design</h3>
-          <p>Interactive workflows, database schemas, and accessible responsive interfaces aligned with real user habits.</p>
+          <h3>UX &amp; Data Design</h3>
+          <p>Clean interfaces and database models built around real users.</p>
         </div>
         <div class="process-step reveal">
           <span class="step-num">03 / BUILD</span>
-          <h3>Iterative Engineering</h3>
-          <p>Clean, modular software developed in transparent sprints with regular demos and stakeholder reviews.</p>
+          <h3>Sprint Engineering</h3>
+          <p>Modular code shipped in transparent milestones with live demos.</p>
         </div>
         <div class="process-step reveal">
           <span class="step-num">04 / LAUNCH</span>
-          <h3>QA, Security &amp; Scale</h3>
-          <p>Cross-device testing, performance hardening, production deployment, documentation, and ongoing support.</p>
+          <h3>QA &amp; Deployment</h3>
+          <p>Testing, security hardening, launch, and ongoing support.</p>
         </div>
       </div>
     </div>
@@ -779,9 +773,9 @@ function buildHomePage() {
   <section class="section section-alt" id="estimator">
     <div class="container">
       <div class="section-header center">
-        <span class="eyebrow">Interactive Planning Tool</span>
+        <span class="eyebrow">Cost Estimator</span>
         <h2>Project Cost &amp; Timeline Estimator</h2>
-        <p>Model your software requirements to generate a preliminary USD or NGN budget range and delivery timeline before scheduling a discovery call.</p>
+        <p>Generate a preliminary USD or NGN budget range and timeline in seconds.</p>
       </div>
       ${renderEstimatorSection()}
     </div>
@@ -790,9 +784,9 @@ function buildHomePage() {
   <section class="section">
     <div class="container">
       <div class="section-header center">
-        <span class="eyebrow">Engineering &amp; Strategy Insights</span>
-        <h2>Practical Guides for Technology Decision-Makers</h2>
-        <p>Original technical articles covering software budgets in Nigeria, SaaS architecture, enterprise systems, and applied AI.</p>
+        <span class="eyebrow">Insights</span>
+        <h2>Guides for Technology Decision-Makers</h2>
+        <p>Concise articles on software costs, architecture, AI, and enterprise tools.</p>
       </div>
       <div class="grid grid-3">
         ${ARTICLES.slice(0, 3)
@@ -805,13 +799,13 @@ function buildHomePage() {
           </div>
           <h3><a href="/insights/${a.slug}">${a.title}</a></h3>
           <p>${a.excerpt}</p>
-          <a href="/insights/${a.slug}" class="card-link">Read Article ${ICONS.arrow}</a>
+          <a href="/insights/${a.slug}" class="card-link">Read Guide ${ICONS.arrow}</a>
         </article>`
           )
           .join('')}
       </div>
       <div style="text-align:center;margin-top:36px;">
-        <a href="/insights" class="btn btn-secondary">Browse All ${ARTICLES.length} Insights ${ICONS.arrow}</a>
+        <a href="/insights" class="btn btn-secondary">All Articles ${ICONS.arrow}</a>
       </div>
     </div>
   </section>
@@ -819,9 +813,8 @@ function buildHomePage() {
   <section class="section section-alt">
     <div class="container">
       <div class="section-header center">
-        <span class="eyebrow">Direct Answers</span>
+        <span class="eyebrow">FAQ</span>
         <h2>Frequently Asked Questions</h2>
-        <p>Clear, factual answers about working with MV-Apex Digital Solutions.</p>
       </div>
       <div class="faq-list">
         ${HOME_FAQS.map(
@@ -835,7 +828,7 @@ function buildHomePage() {
     </div>
   </section>
 
-  ${renderContactSection('Ready to Build Reliable Software?')}`;
+  ${renderContactSection('Start Your Project')}`;
 
   const websiteSchema = {
     '@context': 'https://schema.org',
@@ -872,9 +865,9 @@ function buildServicesHub() {
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="/">Home</a> <span>/</span> <span aria-current="page">Services</span>
       </nav>
-      <span class="eyebrow">10 Core Capabilities</span>
-      <h1>Software Engineering, AI &amp; Digital Transformation Services</h1>
-      <p class="page-hero-lead">We architect and deliver reliable software systems—from custom business applications and multi-tenant SaaS platforms to AI-powered desktop software and enterprise management solutions.</p>
+      <span class="eyebrow">${SERVICES.length} Core Capabilities</span>
+      <h1>Software Engineering &amp; Digital Solutions</h1>
+      <p class="page-hero-lead">Custom software, multi-tenant SaaS, enterprise platforms, AI desktop software, and high-converting websites.</p>
     </div>
   </section>
 
@@ -888,7 +881,7 @@ function buildServicesHub() {
           <span class="badge badge-neutral" style="align-self:flex-start;margin-bottom:12px;">${s.eyebrow}</span>
           <h3><a href="/services/${s.slug}">${s.name}</a></h3>
           <p>${s.summary}</p>
-          <a href="/services/${s.slug}" class="card-link">View Full Service Details ${ICONS.arrow}</a>
+          <a href="/services/${s.slug}" class="card-link">View Details ${ICONS.arrow}</a>
         </article>`
         ).join('')}
       </div>
@@ -898,8 +891,8 @@ function buildServicesHub() {
   <section class="section section-alt">
     <div class="container">
       <div class="cta-banner">
-        <h2>Not Sure Which Architecture Fits Your Goal?</h2>
-        <p>Start with our interactive Cost &amp; Timeline Estimator or speak directly with our senior engineers for an honest technical recommendation.</p>
+        <h2>Ready to Scope Your Project?</h2>
+        <p>Estimate your preliminary budget or talk directly with our engineers.</p>
         <div class="cta-banner-actions">
           <a href="/contact" class="btn btn-primary btn-lg">Start a Project</a>
           <a href="/cost-calculator" class="btn btn-secondary btn-lg">Open Cost Calculator</a>
@@ -909,9 +902,9 @@ function buildServicesHub() {
   </section>`;
 
   return renderLayout({
-    title: 'Software Development & IT Services in Nigeria | MV-Apex Digital Solutions',
+    title: 'Software Development & Digital Services in Nigeria | MV-Apex Digital Solutions',
     description:
-      'Explore MV-Apex services: Custom Software Development, SaaS Development, Enterprise Software, AI Applications, Desktop Software, Church Management Systems, Web Development, IT Consulting, SEO, and Product Strategy.',
+      'Explore MV-Apex services: Custom Software Development, SaaS, Enterprise Software, AI Applications, Desktop Software, Church Management Systems, Web Development, SEO, and Product Strategy.',
     path: '/services',
     activeNav: 'services',
     schemas: [ORGANIZATION_SCHEMA, breadcrumbSchema(crumbs)],
@@ -971,7 +964,7 @@ function buildServicePage(service) {
           <ul class="check-list" style="margin-bottom:24px;">
             ${service.capabilities.map((c) => `<li>${c}</li>`).join('')}
           </ul>
-          <a href="/contact" class="btn btn-primary" style="width:100%;">Request Technical Consultation</a>
+          <a href="/contact" class="btn btn-primary" style="width:100%;">Start a Project</a>
         </div>
       </div>
     </div>
@@ -1053,9 +1046,9 @@ function buildPortfolioHub() {
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="/">Home</a> <span>/</span> <span aria-current="page">Portfolio</span>
       </nav>
-      <span class="eyebrow">Engineering Portfolio</span>
-      <h1>Case Studies Across Enterprise, SaaS, AI, Desktop &amp; Web</h1>
-      <p class="page-hero-lead">Real software systems engineered by MV-Apex Digital Solutions—spanning commercial booking and payments, AI-powered desktop software, enterprise church management, and EdTech SaaS.</p>
+      <span class="eyebrow">Portfolio</span>
+      <h1>Selected Work &amp; Case Studies</h1>
+      <p class="page-hero-lead">Commercial booking platforms, AI desktop software, enterprise church systems, and cloud SaaS.</p>
     </div>
   </section>
 
@@ -1236,9 +1229,9 @@ function buildInsightsHub() {
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="/">Home</a> <span>/</span> <span aria-current="page">Insights</span>
       </nav>
-      <span class="eyebrow">Technical &amp; Strategy Briefs</span>
-      <h1>Insights on Software Engineering, SaaS, AI &amp; Digital Transformation</h1>
-      <p class="page-hero-lead">Practical, original articles written by the MV-Apex engineering and strategy team to help founders, executives, and institutional leaders make sound technology decisions.</p>
+      <span class="eyebrow">Insights</span>
+      <h1>Software, SaaS &amp; AI Guides</h1>
+      <p class="page-hero-lead">Short, practical briefs on software budgets, architecture, AI, and enterprise systems.</p>
     </div>
   </section>
 
@@ -1386,8 +1379,8 @@ function buildAboutPage() {
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="/">Home</a> <span>/</span> <span aria-current="page">About</span>
       </nav>
-      <span class="eyebrow">Company Profile · ${SITE.rcNumber}</span>
-      <h1>A Technology Partner Built on Serious Software Engineering</h1>
+      <span class="eyebrow">About · ${SITE.rcNumber}</span>
+      <h1>Engineering Reliable Digital Software</h1>
       <p class="page-hero-lead">${SITE.tagline}</p>
     </div>
   </section>
@@ -1397,27 +1390,27 @@ function buildAboutPage() {
       <div class="grid grid-2" style="gap:40px;align-items:start;">
         <div class="prose">
           <h2 style="margin-top:0;">Who We Are</h2>
-          <p>${SITE.legalName} (${SITE.rcNumber}) is a Nigerian software engineering, product strategy, and digital transformation company headquartered in Abuja, FCT, Nigeria. We serve businesses, startups, and institutions across Nigeria and internationally.</p>
-          <p>We exist to bridge the gap between complex operational needs and dependable digital execution. Rather than acting as a template-based web agency, we engineer full systems—spanning commercial booking and payment platforms, multi-tenant SaaS products, enterprise institutional management software, and AI-powered desktop applications.</p>
-          <h2>How We Operate</h2>
+          <p>${SITE.legalName} (${SITE.rcNumber}) is an Abuja-based software engineering studio serving businesses, startups, and institutions across Nigeria and worldwide.</p>
+          <p>We engineer full production systems—commercial booking platforms, multi-tenant SaaS apps, enterprise church systems, and AI desktop software.</p>
+          <h2>How We Work</h2>
           <ul class="check-list">
-            <li>Discovery-first architecture so budgets and timelines reflect reality</li>
-            <li>Clean, maintainable codebases with full client IP ownership</li>
-            <li>Honest, verifiable communication—no fabricated metrics or inflated claims</li>
-            <li>Practical local and global integration experience (Monnify, Paystack, cloud APIs)</li>
+            <li>Clear scoping before development begins</li>
+            <li>Clean, maintainable code with full IP ownership</li>
+            <li>Local &amp; global payment integrations (Monnify, Paystack, Stripe)</li>
+            <li>Direct collaboration with senior engineers</li>
           </ul>
         </div>
         <div class="card">
-          <h2 style="font-size:1.3rem;margin-bottom:16px;">Verified Company Details</h2>
+          <h2 style="font-size:1.3rem;margin-bottom:16px;">Company Details</h2>
           <div class="summary-rows" style="margin-top:0;">
-            <div class="summary-row"><span>Registered Name</span><strong>${SITE.legalName}</strong></div>
+            <div class="summary-row"><span>Legal Name</span><strong>${SITE.legalName}</strong></div>
             <div class="summary-row"><span>Registration</span><strong>${SITE.rcNumber}</strong></div>
-            <div class="summary-row"><span>Headquarters</span><strong>Abuja, FCT, Nigeria</strong></div>
-            <div class="summary-row"><span>Service Coverage</span><strong>Nigeria &amp; Global</strong></div>
+            <div class="summary-row"><span>Location</span><strong>Abuja, FCT, Nigeria</strong></div>
+            <div class="summary-row"><span>Coverage</span><strong>Nigeria &amp; Global</strong></div>
             <div class="summary-row"><span>Email</span><strong>${SITE.email}</strong></div>
             <div class="summary-row" style="border-bottom:none;"><span>Phone / WhatsApp</span><strong>${SITE.phoneDisplay}</strong></div>
           </div>
-          <a href="/contact" class="btn btn-primary" style="width:100%;">Schedule a Discovery Call</a>
+          <a href="/contact" class="btn btn-primary" style="width:100%;">Start a Project</a>
         </div>
       </div>
     </div>
@@ -1446,9 +1439,9 @@ function buildCostCalculatorPage() {
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="/">Home</a> <span>/</span> <span aria-current="page">Cost Calculator</span>
       </nav>
-      <span class="eyebrow">Transparent Planning</span>
-      <h1>Software Project Cost &amp; Timeline Estimator</h1>
-      <p class="page-hero-lead">Configure your service type, scale, required modules, and delivery pace to generate a preliminary USD or NGN budget projection.</p>
+      <span class="eyebrow">Cost Calculator</span>
+      <h1>Project Cost &amp; Timeline Estimator</h1>
+      <p class="page-hero-lead">Select your service, scale, and modules for a quick USD or NGN estimate.</p>
     </div>
   </section>
   <section class="section">
@@ -1480,9 +1473,9 @@ function buildContactPage() {
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="/">Home</a> <span>/</span> <span aria-current="page">Contact</span>
       </nav>
-      <span class="eyebrow">Project Enquiries</span>
-      <h1>Start a Project With Our Engineering Team</h1>
-      <p class="page-hero-lead">Share your requirements via the form below, email, or WhatsApp. We will review your scope and arrange a discovery session.</p>
+      <span class="eyebrow">Contact</span>
+      <h1>Start a Project</h1>
+      <p class="page-hero-lead">Send your brief via the form below, email, or WhatsApp.</p>
     </div>
   </section>
   ${renderContactSection('Tell Us About Your Project')}`;
@@ -1490,7 +1483,7 @@ function buildContactPage() {
   return renderLayout({
     title: 'Contact MV-Apex Digital Solutions | Start a Software Project',
     description:
-      'Contact MV-Apex Digital Solutions in Abuja, Nigeria to discuss custom software, SaaS development, enterprise systems, AI applications, desktop software, or IT consulting.',
+      'Contact MV-Apex Digital Solutions in Abuja, Nigeria for custom software, SaaS platforms, enterprise systems, AI applications, desktop software, and web development.',
     path: '/contact',
     activeNav: 'contact',
     schemas: [ORGANIZATION_SCHEMA, breadcrumbSchema(crumbs)],

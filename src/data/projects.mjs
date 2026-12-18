@@ -5,46 +5,45 @@ export const PROJECTS = [
     shortTag: 'Commercial Web · Booking & Payments',
     categories: ['web-development', 'digital-solutions'],
     categoryLabels: ['Web Development', 'Digital Solutions'],
-    industry: 'Hospitality, Health & Wellness',
+    industry: 'Hospitality & Wellness',
     location: 'Kuje, Abuja, Nigeria',
-    productType: 'Web Application & Booking Platform',
+    productType: 'Web Booking & E-Commerce Platform',
     liveUrl: 'https://www.sussespa.com/',
     image: '/assets/sussespa-live.png',
-    imageAlt: 'Live homepage screenshot of the Susse Wellness Spa booking and e-commerce platform',
+    imageAlt: 'Live homepage screenshot of the Susse Wellness Spa booking platform',
     isActualScreenshot: true,
     summary:
-      'A commercial wellness spa website, 4-step online appointment booking platform, e-commerce skincare boutique, and self-service guest booking portal integrated with Moniepoint/Monnify online payments.',
+      '4-step online spa booking platform, skincare boutique, and OTP guest portal powered by Moniepoint/Monnify payments.',
     overview:
-      'Susse Wellness Spa required a modern digital platform that reflects the luxury experience of its physical sanctuary in Kuje, Abuja while automating appointment scheduling, upfront deposit collection, and retail product orders.',
+      'Susse Wellness Spa needed a commercial web platform matching its Abuja sanctuary while automating bookings, deposit payments, and skincare sales.',
     problem:
-      'Manual appointment scheduling via chat and phone calls led to booking conflicts, unconfirmed no-shows, and slow customer inquiries across 48 distinct spa treatments and skincare products.',
+      'Manual chat and phone bookings caused scheduling conflicts, unconfirmed no-shows, and slow inquiries across 48 spa offerings.',
     solution:
-      'MV-Apex Digital Solutions designed and engineered a full commercial web platform featuring a structured treatment catalog across 9 wellness disciplines, a 4-step online reservation workflow, an integrated skincare boutique with shopping cart, and a self-service guest portal secured with one-time verification codes.',
+      'We engineered a complete web platform with 9 treatment categories, a 4-step online reservation flow, an online boutique, and an OTP-secured guest booking portal.',
     features: [
-      'Structured catalog of 9 wellness disciplines and 48 treatment offerings with transparent ₦ pricing and durations',
-      '4-step online appointment booking engine with date/time scheduling and guest preference notes',
-      'Online payment gateway integration via Moniepoint / Monnify supporting debit cards, USSD, and bank transfers',
-      'Flexible payment rules supporting 50% upfront booking deposit or 100% full online settlement',
-      'Self-service Guest Portal (/find-my-booking) using booking reference and 6-digit OTP access to view reservations or pay remaining balances',
-      'Integrated skincare boutique (/shop) with shopping bag (/cart), dark/light theme support, and floating WhatsApp support'
+      '9 wellness disciplines and 48 treatments with live ₦ pricing',
+      '4-step online appointment booking with date, time, and guest notes',
+      'Moniepoint / Monnify checkout (cards, USSD, bank transfer)',
+      '50% deposit or 100% full online payment enforcement',
+      'OTP-verified Guest Portal (/find-my-booking) to check status or pay balances',
+      'Skincare boutique (/shop), cart, light/dark mode, and WhatsApp support'
     ],
     techStack: [
-      'Responsive Web Application Architecture',
-      'Moniepoint / Monnify Payment Gateway Integration',
-      'OTP-Verified Guest Lookup Flow',
-      'Accessible Light & Dark Theme System',
-      'WhatsApp Customer Support Integration'
+      'Responsive Web Architecture',
+      'Moniepoint / Monnify Payment Gateway',
+      'OTP Guest Lookup Flow',
+      'Light & Dark Theme System'
     ],
     contributions: [
-      'End-to-end UX/UI design tailored to luxury hospitality branding',
-      'Booking workflow engineering and payment deposit state management',
-      'E-commerce product catalog and cart experience implementation',
-      'Mobile-first performance optimization and production deployment'
+      'Luxury hospitality UX/UI design',
+      'Booking engine & deposit state logic',
+      'Boutique catalog & shopping bag',
+      'Mobile optimization & production launch'
     ],
     results: [
-      'Live commercial platform operational at sussespa.com serving guests across Abuja',
-      'Eliminated pay-on-arrival ambiguity by enforcing structured 50% deposit or full online checkout',
-      'Enabled 24/7 self-service appointment lookup and balance settlement without manual front-desk intervention'
+      'Live platform operating at sussespa.com',
+      'Enforced 50% deposit or full online checkout—eliminating pay-on-arrival friction',
+      'Enabled 24/7 self-service booking lookup and balance payments'
     ],
     schemaType: 'WebApplication',
     operatingSystem: 'Web Browser'
@@ -52,54 +51,54 @@ export const PROJECTS = [
   {
     slug: 'glorybeam',
     name: 'GloryBeam',
-    shortTag: 'AI-Powered Desktop Software',
+    shortTag: 'AI Desktop Software',
     categories: ['ai-applications', 'desktop-software', 'digital-solutions'],
     categoryLabels: ['AI Applications', 'Desktop Software'],
-    industry: 'Church Media & Presentation Technology',
-    location: 'Local & International Deployment',
+    industry: 'Church Media Technology',
+    location: 'Local & International',
     productType: 'Desktop Software Application',
     liveUrl: '',
     image: '',
-    imageAlt: 'GloryBeam AI-powered church presentation desktop software architecture preview',
+    imageAlt: 'GloryBeam AI-powered church presentation desktop software preview',
     isActualScreenshot: false,
     previewTheme: 'theme-indigo',
-    previewHeader: 'GloryBeam Desktop · Native Presentation Engine',
+    previewHeader: 'GloryBeam · Desktop Presentation App',
     previewModules: [
-      { title: 'AI Lyric & Scripture Cueing', desc: 'Context-aware slide lookup & smart projection assistance' },
-      { title: 'Dual-Display Output', desc: 'Operator control deck + clean live stage/congregation feed' },
-      { title: 'Offline-First Reliability', desc: 'Native desktop execution with zero live-service internet dependency' },
-      { title: 'Media & Lower-Thirds', desc: 'Unified deck for worship slides, scriptures, and announcements' }
+      { title: 'AI Lyric & Scripture Cueing', desc: 'Fast context-aware slide retrieval' },
+      { title: 'Dual-Display Output', desc: 'Operator deck + clean live stage feed' },
+      { title: 'Offline-First Speed', desc: 'Native execution without internet' },
+      { title: 'Service Playlists', desc: 'Worship, scriptures & announcements' }
     ],
     summary:
-      'An AI-powered church presentation desktop software engineered to streamline live worship projection, scripture display, and church media operations with reliable offline-first desktop performance.',
+      'AI-powered church presentation desktop software engineered for fast lyric cueing, scripture projection, and offline-first live stability.',
     overview:
-      'GloryBeam is a dedicated desktop software product built by MV-Apex Digital Solutions to modernize how church media teams prepare and run live presentations. Unlike browser-dependent web apps, GloryBeam runs natively as desktop software to guarantee stability during live services.',
+      'GloryBeam is native desktop software built by MV-Apex for church media teams—running directly on desktop hardware rather than inside a browser.',
     problem:
-      'Church media volunteers frequently struggle with slow manual slide searching, fragmented scripture and lyric workflows, and unpredictable live projection tools that fail under pressure or poor internet connectivity.',
+      'Media volunteers struggle with slow manual slide searches, fragmented scripture tools, and unreliable live projection when internet drops.',
     solution:
-      'We engineered GloryBeam as a specialized desktop application that combines intelligent AI-assisted content retrieval with a purpose-built live presentation control surface, enabling media operators to cue slides, scriptures, and service elements accurately and rapidly.',
+      'We built a dedicated desktop application pairing AI-assisted content retrieval with a dual-display live control deck for rapid, dependable projection.',
     features: [
-      'Native desktop presentation engine designed specifically for live church media booths',
-      'AI-assisted lyric, scripture, and slide cueing to reduce operator latency during live services',
-      'Multi-display output separation for operator preview and audience/stage projection',
-      'Structured service playlist management for worship sets, sermons, and announcements',
-      'Offline-resilient local asset handling for uninterrupted Sunday and midweek operations'
+      'Native desktop engine built for live church media booths',
+      'AI-assisted lyric, scripture, and slide lookup',
+      'Dual-screen separation for operator control and live projection',
+      'Structured playlists for worship sets and sermons',
+      'Offline-resilient local storage for uninterrupted services'
     ],
     techStack: [
-      'Desktop Application Engineering Architecture',
-      'AI / NLP Content Retrieval & Assistance Layer',
-      'Multi-Monitor Presentation Rendering Pipeline',
-      'Local-First Data & Media Asset Storage'
+      'Native Desktop Architecture',
+      'AI / NLP Retrieval Layer',
+      'Multi-Monitor Rendering Pipeline',
+      'Local-First Media Storage'
     ],
     contributions: [
-      'Product architecture and desktop UX design for high-pressure live media environments',
-      'AI workflow design for fast scripture and lyric assistance',
-      'Multi-screen projection output and operator control engineering',
-      'Performance optimization for dependable live desktop execution'
+      'Desktop architecture & live-operator UX design',
+      'AI scripture & lyric search workflow',
+      'Multi-display projection output engineering',
+      'Offline performance optimization'
     ],
     results: [
-      'Demonstrates MV-Apex engineering depth beyond websites into native AI-powered desktop software',
-      'Purpose-built for church media teams requiring speed, reliability, and low operator friction'
+      'Proves MV-Apex engineering beyond websites into native AI desktop software',
+      'Built for speed, reliability, and low operator friction during live services'
     ],
     schemaType: 'SoftwareApplication',
     operatingSystem: 'Desktop (Windows / macOS)'
@@ -110,51 +109,51 @@ export const PROJECTS = [
     shortTag: 'Enterprise Church Management',
     categories: ['enterprise-software', 'digital-solutions'],
     categoryLabels: ['Enterprise Software', 'Digital Solutions'],
-    industry: 'Religious Institutions & Enterprise Administration',
-    location: 'Multi-Branch Institutional Operations',
+    industry: 'Religious Institutions',
+    location: 'Multi-Branch Operations',
     productType: 'Enterprise Management Software',
     liveUrl: '',
     image: '',
-    imageAlt: 'FPM Global enterprise church management software architecture preview',
+    imageAlt: 'FPM Global enterprise church management software preview',
     isActualScreenshot: false,
     previewTheme: 'theme-emerald',
-    previewHeader: 'FPM Global · Enterprise Institutional Platform',
+    previewHeader: 'FPM Global · Enterprise Church Platform',
     previewModules: [
-      { title: 'Member & Registry Directory', desc: 'Centralized records across departments and ministries' },
-      { title: 'Role-Based Governance', desc: 'Granular access controls for leadership and administrators' },
-      { title: 'Operational Workflows', desc: 'Structured approvals, reporting, and branch coordination' },
-      { title: 'Institutional Analytics', desc: 'Executive visibility into attendance, growth, and activities' }
+      { title: 'Member Directory', desc: 'Central records across ministries' },
+      { title: 'Role Governance', desc: 'Granular access by leadership tier' },
+      { title: 'Workflow Approvals', desc: 'Structured branch & dept processes' },
+      { title: 'Executive Reports', desc: 'Live attendance & activity visibility' }
     ],
     summary:
-      'An enterprise church management solution engineered to centralize institutional administration, member records, departmental coordination, and complex multi-level operational workflows.',
+      'Enterprise church management software unifying member registries, departmental workflows, role governance, and multi-branch reporting.',
     overview:
-      'FPM Global is an enterprise-grade church management system developed to support large-scale institutional administration. It replaces disconnected spreadsheets and manual paper processes with a unified operational backbone.',
+      'FPM Global is an enterprise church management system replacing scattered spreadsheets with a unified administrative backbone.',
     problem:
-      'Growing religious institutions manage complex organizational structures spanning multiple departments, fellowships, leaders, and administrative records. Without centralized enterprise software, reporting becomes fragmented, accountability slows down, and leadership lacks real-time operational clarity.',
+      'Large ministries managing multiple departments and branches face fragmented records, slow reporting, and limited operational visibility.',
     solution:
-      'MV-Apex engineered FPM Global around structured institutional data models, role-based access control, and workflow-driven administrative modules that keep pastoral leadership, departmental heads, and administrative staff aligned on a single source of truth.',
+      'MV-Apex engineered structured institutional data models, role-based access control, and workflow modules keeping leadership and staff aligned.',
     features: [
-      'Centralized member directory and institutional record management',
-      'Role-based access control (RBAC) supporting distinct administrative and leadership tiers',
-      'Multi-department and ministry workflow coordination tools',
-      'Structured operational reporting and executive oversight dashboards',
-      'Scalable enterprise data architecture designed for multi-branch institutional growth'
+      'Centralized member and departmental registry',
+      'Hierarchical role-based access control (RBAC)',
+      'Multi-department and branch workflow coordination',
+      'Executive oversight and operational reporting dashboards',
+      'Scalable data model for multi-branch growth'
     ],
     techStack: [
       'Enterprise Web & API Architecture',
-      'Relational Database Modeling for Institutional Hierarchies',
-      'Role-Based Access Control (RBAC) & Audit Trails',
-      'Modular Administrative Reporting Engine'
+      'Hierarchical Relational Database',
+      'RBAC & Audit Trails',
+      'Modular Reporting Engine'
     ],
     contributions: [
-      'Institutional requirements analysis and enterprise workflow modeling',
-      'Database architecture for hierarchical church and departmental administration',
-      'Full-stack engineering of core administrative and reporting modules',
-      'Security, access governance, and deployment architecture'
+      'Institutional workflow & hierarchy modeling',
+      'Enterprise database & security design',
+      'Full-stack administrative module engineering',
+      'Deployment & governance setup'
     ],
     results: [
-      'Unified fragmented institutional records into a structured enterprise management environment',
-      'Demonstrates MV-Apex capability in complex business workflows and institutional software engineering'
+      'Unified fragmented church records into one structured enterprise system',
+      'Demonstrates capability in complex institutional software workflows'
     ],
     schemaType: 'SoftwareApplication',
     operatingSystem: 'Web / Cloud Enterprise'
@@ -165,42 +164,41 @@ export const PROJECTS = [
     shortTag: 'EdTech SaaS Platform',
     categories: ['saas-platforms', 'enterprise-software', 'web-development'],
     categoryLabels: ['SaaS Platforms', 'Enterprise Software'],
-    industry: 'Education Technology (EdTech)',
+    industry: 'Education Technology',
     location: 'Nigeria',
     productType: 'Multi-Tenant SaaS Platform',
     liveUrl: '',
     image: '/assets/schoolmanagr.png',
-    imageAlt: 'SchoolManagr EdTech SaaS portal dashboard interface',
+    imageAlt: 'SchoolManagr EdTech SaaS portal dashboard',
     isActualScreenshot: true,
     summary:
-      'A multi-tenant school management SaaS platform streamlining academic administration, student records, staff workflows, and parent-school communications.',
+      'Multi-tenant school management SaaS streamlining academic records, staff workflows, and parent-school communications.',
     overview:
-      'SchoolManagr is an EdTech SaaS platform built to help educational institutions digitize daily academic and administrative operations within a unified cloud portal.',
+      'SchoolManagr is a cloud SaaS platform helping schools digitize daily academic and administrative operations in one portal.',
     problem:
-      'Schools often rely on paper registers and disconnected tools for student records, grading, fee tracking, and communication—creating administrative bottlenecks for teachers and school proprietors.',
+      'Schools relying on paper registers and disconnected tools face bottlenecks in grading, attendance, and parent communication.',
     solution:
-      'We engineered a multi-tenant SaaS portal featuring dedicated dashboards for administrators, educators, and stakeholders, structured around clean data isolation and scalable cloud operations.',
+      'We engineered a multi-tenant portal with isolated school workspaces and role-specific dashboards for admins and teachers.',
     features: [
-      'Multi-tenant school workspace architecture',
-      'Student enrollment, attendance, and academic record management',
-      'Role-based dashboards for school administrators and teaching staff',
-      'Streamlined parent-school communication workflows',
-      'Cloud-hosted database architecture built for multi-school onboarding'
+      'Multi-tenant school workspace isolation',
+      'Enrollment, attendance, and academic records',
+      'Role-based admin and educator dashboards',
+      'Parent-school communication workflows'
     ],
     techStack: [
-      'Multi-Tenant SaaS Web Architecture',
-      'Role-Based Authentication & Authorization',
-      'Relational Cloud Database Design',
-      'Responsive Portal UI Engineering'
+      'Multi-Tenant SaaS Architecture',
+      'Role-Based Auth',
+      'Cloud Relational Database',
+      'Responsive Portal UI'
     ],
     contributions: [
-      'SaaS multi-tenancy architecture and database schema design',
-      'Dashboard UI/UX design for educational administrators',
-      'Core academic and administrative module engineering'
+      'Multi-tenant schema & isolation design',
+      'Admin & teacher dashboard UX',
+      'Core academic module engineering'
     ],
     results: [
-      'Delivered a scalable SaaS foundation capable of onboarding multiple schools independently',
-      'Simplified day-to-day administrative coordination across school departments'
+      'Scalable SaaS foundation ready for independent school onboarding',
+      'Simplified coordination across school departments'
     ],
     schemaType: 'SoftwareApplication',
     operatingSystem: 'Web / Cloud SaaS'
@@ -211,40 +209,40 @@ export const PROJECTS = [
     shortTag: 'PropTech Web Platform',
     categories: ['web-development', 'saas-platforms'],
     categoryLabels: ['Web Development', 'SaaS Platforms'],
-    industry: 'Real Estate & Property Technology (PropTech)',
+    industry: 'Real Estate (PropTech)',
     location: 'Nigeria',
-    productType: 'Multi-Tenant Real Estate Portal',
+    productType: 'Real Estate Portal',
     liveUrl: '',
     image: '/assets/realtorcrest.png',
-    imageAlt: 'Realtorcrest real estate listings and agency portal interface',
+    imageAlt: 'Realtorcrest real estate portal interface',
     isActualScreenshot: true,
     summary:
-      'An interactive real estate portal engineered for property agencies and developers to manage listings, showcase developments, and coordinate broker networks.',
+      'Interactive real estate portal for property agencies and developers to manage listings, showcase projects, and capture buyer leads.',
     overview:
-      'Realtorcrest provides real estate agencies and property developers in Nigeria with a credible, conversion-focused digital platform for managing property inventories and connecting buyers with verified listings.',
+      'Realtorcrest gives property agencies and developers in Nigeria a credible digital platform for verified listings and buyer inquiries.',
     problem:
-      'Real estate agencies frequently face low buyer trust online due to cluttered listing directories, slow mobile experiences, and inconsistent property presentation.',
+      'Cluttered directories and slow mobile pages erode buyer trust and reduce qualified inspection bookings.',
     solution:
-      'MV-Apex designed and developed a modern PropTech platform combining institutional visual credibility, structured property listing management, and clear lead-capture funnels.',
+      'We built a clean, mobile-first PropTech portal with structured property filtering and direct lead-capture funnels.',
     features: [
-      'Structured property listing catalog with category and location filtering',
-      'Multi-agency and broker network listing presentation',
-      'Conversion-oriented inquiry and inspection booking touchpoints',
-      'Mobile-first responsive interface optimized for property buyers on smartphones'
+      'Filterable property listing catalog',
+      'Agency and broker network presentation',
+      'Inspection inquiry & lead-capture flows',
+      'Mobile-first responsive layout'
     ],
     techStack: [
-      'Modern Responsive Web Engineering',
-      'Structured Property Data & Search Filtering',
-      'SEO-Friendly Listing Architecture'
+      'Responsive Web Engineering',
+      'Structured Property Search',
+      'Technical SEO Architecture'
     ],
     contributions: [
-      'Information architecture and PropTech UI/UX design',
-      'Front-end and portal engineering for listing discovery',
-      'Technical SEO and conversion funnel alignment'
+      'PropTech UX & information architecture',
+      'Listing portal development',
+      'SEO & conversion alignment'
     ],
     results: [
-      'Established a credible digital presence tailored to Nigerian real estate buyers and developers',
-      'Streamlined property discovery and direct buyer inquiries'
+      'Credible online presence tailored to Nigerian property buyers',
+      'Streamlined listing discovery and buyer inquiries'
     ],
     schemaType: 'WebApplication',
     operatingSystem: 'Web Browser'
@@ -252,42 +250,42 @@ export const PROJECTS = [
   {
     slug: 'career-impact-lab',
     name: 'Career Impact Lab',
-    shortTag: 'Digital Learning & Product Strategy',
+    shortTag: 'Digital Learning Platform',
     categories: ['web-development', 'digital-solutions'],
     categoryLabels: ['Web Development', 'Digital Solutions'],
-    industry: 'Career Development & Professional Training',
+    industry: 'Professional Training',
     location: 'Abuja, Nigeria & Global',
-    productType: 'Digital Platform & Product Strategy',
+    productType: 'Digital Platform & Strategy',
     liveUrl: '',
     image: '/assets/career_impact.png',
     imageAlt: 'Career Impact Lab digital platform interface',
     isActualScreenshot: true,
     summary:
-      'A digital career strategy and professional development platform built to equip ambitious professionals with modern skills and structured growth programs.',
+      'Career development platform built to structure training programs, guide participant onboarding, and support global outreach.',
     overview:
-      'Career Impact Lab partnered with MV-Apex to build a clear, authoritative digital platform that presents its career acceleration programs, coaching initiatives, and professional resources to a global audience.',
+      'Career Impact Lab partnered with MV-Apex to create an authoritative web platform presenting its career acceleration programs.',
     problem:
-      'Professional development brands need a cohesive digital experience that communicates authority, clearly structures program offerings, and converts visitors into enrolled participants.',
+      'Training brands need clear program architecture and smooth onboarding flows to convert visitors into enrolled participants.',
     solution:
-      'We delivered product strategy, user journey mapping, and a modern responsive web platform engineered for clarity, fast loading, and program discovery.',
+      'We delivered product positioning, user journey mapping, and a fast, search-ready responsive web platform.',
     features: [
-      'Program showcase and structured career development pathways',
-      'User journey mapping focused on participant onboarding and inquiries',
-      'Clean, accessible typography and mobile-first responsive layout',
-      'Search-optimized page structure for organic discovery'
+      'Structured career program pathways',
+      'Conversion-focused participant onboarding',
+      'Accessible mobile-first typography',
+      'Search-optimized page structure'
     ],
     techStack: [
-      'Product Strategy & UX Architecture',
+      'Product Strategy & UX',
       'Responsive Web Development',
-      'On-Page SEO & Performance Optimization'
+      'On-Page SEO Optimization'
     ],
     contributions: [
-      'Product positioning and user journey design',
-      'Web design and frontend development',
-      'SEO structure and conversion flow optimization'
+      'Product positioning & user journeys',
+      'Web design & frontend engineering',
+      'SEO & conversion setup'
     ],
     results: [
-      'Provided a modern, credible online home for Career Impact Lab programs and outreach'
+      'Clear, credible digital home for programs and global outreach'
     ],
     schemaType: 'WebSite',
     operatingSystem: 'Web Browser'
@@ -295,43 +293,43 @@ export const PROJECTS = [
   {
     slug: 'lumina-crm',
     name: 'Lumina CRM & Growth Platform',
-    shortTag: 'Digital Marketing & CRM Strategy',
+    shortTag: 'Digital Marketing & CRO',
     categories: ['digital-solutions', 'web-development'],
     categoryLabels: ['Digital Solutions', 'Web Development'],
-    industry: 'B2B CRM & Digital Growth',
+    industry: 'B2B CRM & Growth',
     location: 'Nigeria',
-    productType: 'Digital Growth & Conversion Architecture',
+    productType: 'Growth & Conversion Architecture',
     liveUrl: '',
     image: '/assets/lumina.png',
-    imageAlt: 'Lumina CRM digital campaign and conversion landing interface',
+    imageAlt: 'Lumina CRM landing interface',
     isActualScreenshot: true,
     summary:
-      'A conversion-focused digital presence and search acquisition strategy engineered to align CRM product positioning with high-intent B2B lead capture.',
+      'Conversion-focused B2B landing system and technical SEO strategy built to turn search traffic into qualified CRM leads.',
     overview:
-      'Lumina needed a cohesive digital marketing and landing architecture capable of clearly explaining its CRM value proposition and capturing qualified B2B leads through organic and paid channels.',
+      'Lumina needed a cohesive landing architecture capable of explaining its CRM clearly and capturing qualified B2B inquiries.',
     problem:
-      'Generic landing pages and misaligned campaign messaging created friction between initial visitor interest and qualified sales conversations.',
+      'Generic landing pages and disjointed messaging created friction between initial search clicks and product demos.',
     solution:
-      'MV-Apex restructured the landing page hierarchy, implemented technical SEO foundations, and mapped clear conversion journeys from search intent to product inquiry.',
+      'We restructured the page hierarchy, applied technical SEO, and aligned conversion forms with analytics tracking.',
     features: [
-      'Conversion-focused B2B landing page architecture',
-      'Technical SEO and search-intent content alignment',
-      'Structured lead-capture forms and analytics event tracking',
-      'Responsive design engineered for fast mobile loading'
+      'B2B conversion landing architecture',
+      'Technical SEO & search-intent alignment',
+      'Structured lead forms & event tracking',
+      'Fast mobile-first performance'
     ],
     techStack: [
-      'Conversion Rate Optimization (CRO)',
-      'Technical SEO & Search Strategy',
-      'Modern Responsive Web Engineering',
-      'Analytics & Funnel Tracking'
+      'Conversion Rate Optimization',
+      'Technical SEO Strategy',
+      'Responsive Web Engineering',
+      'Analytics Instrumentation'
     ],
     contributions: [
-      'Digital growth strategy and search intent mapping',
-      'Landing system UI/UX design and engineering',
-      'Conversion funnel instrumentation and optimization'
+      'Search-intent & growth strategy',
+      'Landing UI design & build',
+      'Funnel tracking setup'
     ],
     results: [
-      'Aligned product messaging, organic search structure, and lead capture into a unified B2B acquisition funnel'
+      'Aligned messaging, organic structure, and lead capture into one B2B funnel'
     ],
     schemaType: 'WebSite',
     operatingSystem: 'Web Browser'

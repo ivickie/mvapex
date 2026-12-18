@@ -3,9 +3,9 @@ export const SITE = {
   legalName: 'MVApex Digital Solutions LTD',
   rcNumber: 'RC 9587441',
   url: 'https://www.mvapex.com.ng',
-  tagline: 'A technology partner that transforms complex business ideas into powerful digital solutions.',
+  tagline: 'Turning complex business ideas into reliable digital software.',
   description:
-    'MV-Apex Digital Solutions is a Nigerian software engineering and digital transformation company building custom software, SaaS platforms, enterprise systems, AI-powered desktop applications, and high-converting web solutions for local and international organizations.',
+    'MV-Apex Digital Solutions is a Nigerian software engineering company building custom software, SaaS platforms, enterprise systems, AI desktop apps, and commercial websites.',
   email: 'hello@mvapex.com.ng',
   supportEmail: 'support@mvapex.com.ng',
   phoneDisplay: '+234 703 728 8929',
@@ -19,7 +19,7 @@ export const SITE = {
     countryCode: 'NG',
     full: 'Flat 3, Off Prayer Road, Behind Total Filling Station, Jikwoyi-Agwangade, Abuja, FCT, Nigeria'
   },
-  hours: 'Monday – Friday, 8:00 AM – 5:00 PM (WAT)',
+  hours: 'Mon – Fri, 8:00 AM – 5:00 PM (WAT)',
   socials: {
     facebook: 'https://www.facebook.com/MVApex',
     github: 'https://github.com/ivickie'
@@ -27,7 +27,7 @@ export const SITE = {
   logo: '/assets/logo.png',
   favicon: '/assets/favicon.png',
   ogImage: 'https://www.mvapex.com.ng/assets/logo.png',
-  publishDate: '2026-11-24'
+  publishDate: '2026-12-18'
 };
 
 export const PORTFOLIO_CATEGORIES = [

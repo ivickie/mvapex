@@ -33,6 +33,7 @@ function routeExistsInDist(href) {
 
 for (const file of htmlFiles) {
   const relFile = relative(DIST, file).replace(/\\/g, '/');
+  if (/^google[a-f0-9]+\.html$/i.test(relFile)) continue;
   const html = readFileSync(file, 'utf8');
 
   // 1. Title & Meta Description uniqueness

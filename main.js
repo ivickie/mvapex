@@ -142,7 +142,6 @@ const ESTIMATOR_RATES = {
     ai: { label: 'AI Application Development', base: 6500, weeks: 7 },
     desktop: { label: 'Desktop Application Development', base: 6000, weeks: 7 },
     web: { label: 'Website Design & Development', base: 2500, weeks: 3 },
-    consulting: { label: 'IT Consulting & Architecture', base: 1500, weeks: 2 },
     marketing: { label: 'Digital Marketing & SEO', base: 1800, weeks: 4 },
     product: { label: 'Product Strategy & Management', base: 2800, weeks: 4 }
   },
